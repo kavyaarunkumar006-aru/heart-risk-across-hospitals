@@ -1,0 +1,53 @@
+{
+  "model": "random_forest",
+  "model_label": "Random Forest",
+  "feature_set": "core",
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "sex",
+    "fbs",
+    "exang",
+    "cp",
+    "restecg"
+  ],
+  "threshold": 0.4266,
+  "target_recall": 0.9,
+  "trained_on": {
+    "cleveland": 303,
+    "hungary": 294,
+    "switzerland": 123,
+    "va_long_beach": 200
+  },
+  "ranges": {
+    "age": {
+      "min": 28.0,
+      "max": 77.0,
+      "median": 54.0
+    },
+    "trestbps": {
+      "min": 80.0,
+      "max": 200.0,
+      "median": 130.0
+    },
+    "chol": {
+      "min": 85.0,
+      "max": 603.0,
+      "median": 239.5
+    },
+    "thalach": {
+      "min": 60.0,
+      "max": 202.0,
+      "median": 140.0
+    },
+    "oldpeak": {
+      "min": -2.6,
+      "max": 6.2,
+      "median": 0.5
+    }
+  },
+  "sklearn_version": "1.9.1"
+}

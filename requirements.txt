@@ -1,0 +1,6 @@
+# For Streamlit Community Cloud and quick installs: the app plus the heartrisk package
+-e .
+streamlit>=1.40
+plotly>=5.20
+shap>=0.45
+matplotlib>=3.8

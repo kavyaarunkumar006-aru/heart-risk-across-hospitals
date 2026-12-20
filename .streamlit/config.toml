@@ -1,0 +1,14 @@
+[theme.light]
+primaryColor = "#2b6f8f"
+
+[theme.dark]
+primaryColor = "#6fb3d2"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
