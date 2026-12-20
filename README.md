@@ -3,6 +3,9 @@
 **Does a heart disease model trained at one hospital still work at another?** A replication and extension of Detrano et al. (1989) on 920 patients from four hospitals in the USA, Hungary and Switzerland, focused on a question that most machine-learning projects on these data skip: what happens to the tests that a hospital did not do.
 
 [![CI](https://github.com/kavyaarunkumar006-aru/heart-risk-across-hospitals/actions/workflows/ci.yml/badge.svg)](https://github.com/kavyaarunkumar006-aru/heart-risk-across-hospitals/actions/workflows/ci.yml)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://heart-risk-across-hospitals-ydjbawe5caktrokgryjagd.streamlit.app/)
+
+**Live app:** https://heart-risk-across-hospitals-ydjbawe5caktrokgryjagd.streamlit.app/
 
 > Research and education only. This is not a medical device and must not be used to diagnose anyone.
 
@@ -127,6 +130,8 @@ The usual question, "which algorithm is most accurate?", matters least here: thr
 Weighted recalibration for prevalence shift, multiple imputation trained per hospital, and validation on a contemporary cohort.
 
 ## The app
+
+Try it online: [open the live app](https://heart-risk-across-hospitals-ydjbawe5caktrokgryjagd.streamlit.app/)
 
 ![App](docs/screenshots/findings.png)
 
