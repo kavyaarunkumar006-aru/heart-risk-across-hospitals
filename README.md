@@ -139,7 +139,7 @@ Five tabs: **Findings** (all results above, interactive), **Risk explorer** (est
 
 ## Run it
 
-**Requirements:** Python 3.10 or newer.
+**Requirements:** Python 3.11 or newer.
 
 ```bash
 git clone https://github.com/kavyaarunkumar006-aru/heart-risk-across-hospitals.git
@@ -187,7 +187,7 @@ heart-risk-across-hospitals/
 ├── docs/                # literature review, TRIPOD+AI checklist, screenshots
 ├── MODEL_CARD.md
 ├── Dockerfile
-└── .github/workflows/ci.yml   # lint, tests on Python 3.10 and 3.12, Docker build
+└── .github/workflows/ci.yml   # lint, tests on Python 3.11 and 3.12, Docker build
 ```
 
 ## Reporting

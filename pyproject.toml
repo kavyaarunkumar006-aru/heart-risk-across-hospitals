@@ -7,7 +7,7 @@ name = "heartrisk"
 version = "1.0.0"
 description = "Does a heart disease model trained at one hospital work at another? External validation, explainability and fairness audit on the 4-hospital UCI data."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Kavya Arunkumar" }]
 dependencies = [
@@ -31,7 +31,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
